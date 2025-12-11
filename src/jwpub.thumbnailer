@@ -1,0 +1,4 @@
+[Thumbnailer Entry]
+TryExec=jwpub-thumbnailer
+Exec=jwpub-thumbnailer %i %o %s
+MimeType=application/x-jwpub;application/x-jwlplaylist;

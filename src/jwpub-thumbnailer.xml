@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+    <mime-type type="application/x-jwpub">
+        <comment>JW Library Publication</comment>
+        <generic-icon name="application/x-jwpub"/>
+        <glob pattern="*.jwpub"/>
+    </mime-type>
+    <mime-type type="application/x-jwlplaylist">
+        <comment>JW Library Playlist</comment>
+        <generic-icon name="application/x-jwlplaylist"/>
+        <glob pattern="*.jwlplaylist"/>
+    </mime-type>
+</mime-info>
